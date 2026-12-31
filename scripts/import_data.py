@@ -714,6 +714,11 @@ def parse_shopping_catalog():
                         spell_df = pd.DataFrame(table)
                         transform_and_save_spell_df(magic,magic_family,dmgtype,aff,eff,spell_df)
 
+                    case 10:
+                        spell_df = pd.DataFrame(table)
+                        if (spell_df.iloc[0,0] == "Support spells"):
+                            transform_and_save_spell_df("Neutral","Neutral",None,None,None,spell_df)
+
             if current_mode == 5:
                 current_mode = 6
                 continue
