@@ -5,7 +5,7 @@ from app.api.routes.armament import router as armament_router
 from app.api.routes.cs import router as cs_router
 from fastapi.middleware.cors import CORSMiddleware
 
-app = FastAPI()
+app = FastAPI(root_path="/api")
 #app.include_router(class_router)
 app.include_router(referentiel_router)
 #app.include_router(armament_router)
